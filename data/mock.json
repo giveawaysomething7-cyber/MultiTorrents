@@ -1,0 +1,50 @@
+[
+  {
+    "provider": "blender",
+    "type": "movie",
+    "id": "tt1254207",
+    "title": "DEMO ONLY — simulated 4K result",
+    "quality": "2160p",
+    "url": "https://example.invalid/demo-4k.mp4",
+    "license": "SIMULATED",
+    "source": "https://example.invalid/",
+    "seeders": 20,
+    "size": 4000000000
+  },
+  {
+    "provider": "manual",
+    "type": "movie",
+    "id": "tt1254207",
+    "title": "DEMO ONLY — simulated 1080p result",
+    "quality": "1080p",
+    "url": "https://example.invalid/demo-1080p.mp4",
+    "license": "SIMULATED",
+    "source": "https://example.invalid/",
+    "seeders": 80,
+    "size": 1000000000
+  },
+  {
+    "provider": "manual",
+    "type": "movie",
+    "id": "tt1254207",
+    "title": "DEMO ONLY — simulated 720p result",
+    "quality": "720p",
+    "url": "https://example.invalid/demo-720p.mp4",
+    "license": "SIMULATED",
+    "source": "https://example.invalid/",
+    "seeders": 40,
+    "size": 500000000
+  },
+  {
+    "provider": "manual",
+    "type": "series",
+    "id": "tt0000000:1:1",
+    "title": "DEMO ONLY — simulated episode",
+    "quality": "1080p",
+    "url": "https://example.invalid/demo-episode.mp4",
+    "license": "SIMULATED",
+    "source": "https://example.invalid/",
+    "seeders": 10,
+    "size": 300000000
+  }
+]
