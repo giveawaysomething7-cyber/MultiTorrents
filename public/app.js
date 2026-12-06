@@ -25,7 +25,8 @@ function update() {
   c.sort=qs('#sort').value;
   const ok=fields.every(k=>c[k].length>0);
   const token=btoa(JSON.stringify(c)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
-  const url=new URL('/'+token+'/manifest.json',location.origin).href;
+  const isDefault=c.providers.length===4&&c.types.length===2&&c.qualities.length===5&&c.sort==='seeders';
+  const url=new URL(isDefault?'/manifest.json':'/'+token+'/manifest.json',location.origin).href;
   const stremio=url.replace(/^https?:\/\//,'stremio://');
   deep.value=ok?stremio:'';
   https.value=ok?url:'';
@@ -51,3 +52,5 @@ qs('#copy').addEventListener('click',()=>copyField(deep));
 qs('#copy-https').addEventListener('click',()=>copyField(https));
 document.addEventListener('change',e=>{if(e.target.matches('input[type="checkbox"],select'))update();});
 update();
+
+const tv=qs('#tv-url');tv.value=new URL('/manifest.json',location.origin).href;qs('#tv-install').href=tv.value.replace(/^https?:\/\//,'stremio://');qs('#copy-tv').addEventListener('click',()=>copyField(tv));
